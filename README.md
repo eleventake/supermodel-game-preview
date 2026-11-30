@@ -1,8 +1,8 @@
-# Super Model preview, core v44 / native v57
+# Super Model preview, core v45 / native v57
 
-Copy plate fix on the accepted v43 image. A plate the party page hides (a copy that is down or off
-stage) no longer renders in the top-left corner over the title, and plates grow to fit the copy
-names. One ui layer (5 files), native v57 unchanged.
+Duel copy name fix on the accepted v44 image. On portrait phones the duel shows the full copy name
+(it was cut to "A perfe...") and the health number wraps under it. One ui layer (10 files), native
+v57 unchanged.
 
 Source/image build is separate from release acceptance. No GitHub Actions or auto deploy.
 
